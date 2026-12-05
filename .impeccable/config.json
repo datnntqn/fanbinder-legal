@@ -1,0 +1,105 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "*",
+        "value": "*",
+        "files": [
+          ".superpowers/brainstorm/5698-1796466426/content/redesign-v1.html"
+        ],
+        "createdAt": "2026-12-05T10:34:46.083Z",
+        "reason": "agent: throwaway preview mockup in gitignored .superpowers/, not shipped"
+      },
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T10:45:16.902Z",
+        "reason": "agent: dashed ticket perforations (.stub .tear, .plan .price), the app's TicketStub/PlanTicket"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T10:45:16.928Z",
+        "reason": "agent: binder world: cards in PVC pockets on a sheet, sticky note on loose-leaf; intended object nesting"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "privacy.html"
+        ],
+        "createdAt": "2026-12-05T10:45:16.955Z",
+        "reason": "agent: binder world: cards in PVC pockets on a sheet, sticky note on loose-leaf; intended object nesting"
+      },
+      {
+        "rule": "nested-cards",
+        "value": "*",
+        "files": [
+          "support.html"
+        ],
+        "createdAt": "2026-12-05T10:45:16.980Z",
+        "reason": "agent: binder world: cards in PVC pockets on a sheet, sticky note on loose-leaf; intended object nesting"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-05T10:45:17.004Z",
+        "reason": "agent: barcode on the ticket and punched binder holes, real objects"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "privacy.html"
+        ],
+        "createdAt": "2026-12-05T10:45:17.030Z",
+        "reason": "agent: barcode on the ticket and punched binder holes, real objects"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "support.html"
+        ],
+        "createdAt": "2026-12-05T10:45:17.055Z",
+        "reason": "agent: barcode on the ticket and punched binder holes, real objects"
+      },
+      {
+        "rule": "repeating-stripes-gradient",
+        "value": "*",
+        "files": [
+          "terms.html"
+        ],
+        "createdAt": "2026-12-05T10:45:17.080Z",
+        "reason": "agent: barcode on the ticket and punched binder holes, real objects"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "*",
+        "files": [
+          ".superpowers/brainstorm/5698-1796466426/content/redesign-v1.html"
+        ],
+        "createdAt": "2026-12-05T10:49:26.997Z",
+        "reason": "agent: throwaway preview mockup in gitignored .superpowers/, not shipped"
+      }
+    ]
+  },
+  "hook": {
+    "enabled": false,
+    "limits": {
+      "maxFindings": 5,
+      "maxChars": 8000
+    }
+  }
+}

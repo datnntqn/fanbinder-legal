@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#FFF7EC" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1C1A2E" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#6B5CFF" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#231E52" media="(prefers-color-scheme: dark)">
 <title>推冊: a binder for your bias · 把本命收進卡冊</title>
 <meta name="description" content="推冊 is an offline binder for K-pop and J-pop fans: photocards, goods, ticket dates and fan spending in one place. No ads, no account, no tracking. 小卡、周邊、行程與應援記帳，一本收好。">
 <meta property="og:title" content="推冊">
@@ -13,13 +13,13 @@
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..100,400..900&family=Huninn&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..80,800..900&family=Huninn&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
 <script src="assets/site.js"></script>
 </head>
 <body>
 <header class="top">
-  <a class="logo" href="index.html"><img src="assets/icon-512.png" alt="" width="34" height="34">推冊</a>
+  <a class="logo" href="index.html"><img src="assets/apple-touch-icon.png" alt="" width="32" height="32">推冊</a>
   <div class="right">
     <nav aria-label="Site"><a href="#features"><span class="zh">功能</span><span class="en">Features</span></a><a href="#pricing"><span class="zh">價格</span><span class="en">Pricing</span></a><a href="privacy.html"><span class="zh">隱私</span><span class="en">Privacy</span></a><a href="support.html"><span class="zh">支援</span><span class="en">Support</span></a></nav>
     <button class="lang" data-lang-toggle aria-label="切換語言 / Switch language"><span class="zh">EN</span><span class="en">中文</span></button>
@@ -27,17 +27,15 @@
   </div>
 </header>
 
-<main>
-<section class="hero">
+<main class="binder">
+<section class="sheet hero" aria-labelledby="title">
   <div class="banner" id="banner">
-    <div class="banner-in">
-      <h1><span class="zh">把本命<br>收進卡冊</span><span class="en">A binder<br>for your bias</span></h1>
-      <p><span class="zh">小卡、周邊、行程和應援花費，收在同一本。</span><span class="en">Cards, goods, dates and fan spending, kept in one book.</span></p>
-    </div>
+    <h1 id="title"><span class="zh">把本命收進卡冊</span><span class="en">A binder for your bias</span></h1>
+    <p><span class="zh">小卡、周邊、行程和應援花費，收在同一本。拍下實體小卡自動裁切；全部離線，不用帳號，沒有廣告。</span><span class="en">Cards, goods, dates and fan spending, kept in one book. Photograph a real card and it crops itself. All offline: no account, no ads.</span></p>
   </div>
 
-  <div class="hero-body">
-    <div class="stage">
+  <div class="pockets" id="features">
+    <div class="pocket">
       <div class="toploader" id="tl">
         <div class="card">
           <div class="face"></div>
@@ -46,94 +44,87 @@
           <span class="era">ERA 01</span>
           <div class="holo"></div>
         </div>
-        <span class="sticker" style="right:-6px;top:30%">🎀</span>
-        <span class="sticker" style="left:-8px;bottom:18%">⭐</span>
       </div>
-      <div class="pots" role="group" aria-label="推し色 / Bias colour">
-        <button class="pot" style="--c:#FF5C8A" data-c="#FF5C8A" aria-pressed="true" aria-label="Pink"></button>
-        <button class="pot" style="--c:#6B5CFF" data-c="#6B5CFF" aria-label="Violet"></button>
-        <button class="pot" style="--c:#2EC4B6" data-c="#2EC4B6" aria-label="Mint"></button>
-        <button class="pot" style="--c:#FFB02E" data-c="#FFB02E" aria-label="Orange"></button>
-        <button class="pot" style="--c:#1C1A2E" data-c="#1C1A2E" aria-label="Black"></button>
+    </div>
+
+    <div class="pocket">
+      <div class="ticket">
+        <b><span class="zh">下載<br>推冊</span><span class="en">Get<br>推冊</span></b>
+        <span class="t-meta"><span class="zh">iPhone · 免費開始</span><span class="en">Free on iPhone</span></span>
+        <span class="barcode" aria-hidden="true"></span>
+        <span class="t-k">No.000001</span>
+        <a class="btn" href="#" data-appstore>Download on the App Store</a>
       </div>
-      <p class="hint"><span class="zh">選一個推し色，再拖動小卡看雷射光</span><span class="en">Pick a bias colour, then move the card to see the holo</span></p>
     </div>
 
-    <div class="hero-copy">
-      <p class="lede"><span class="zh">拍下實體小卡，自動裁切，裝進硬卡套。抽選、匯款截止日一起提醒，花了多少也一目了然。全部離線，不用帳號，沒有廣告。</span><span class="en">Photograph a real card and it crops itself into a sleeve. Ticket lottery and payment deadlines get reminders, and you can see what you spent. All offline: no account, no ads.</span></p>
-      <a class="btn" href="#" data-appstore>Download on the App Store</a>
-      <ul class="facts">
-        <li><span class="zh">無廣告</span><span class="en">No ads</span></li>
-        <li><span class="zh">不用帳號</span><span class="en">No account</span></li>
-        <li><span class="zh">資料只在你的 iCloud</span><span class="en">Your data stays in your iCloud</span></li>
-        <li>繁體中文 · English</li>
-      </ul>
+    <article class="pocket feat">
+      <div class="front" aria-hidden="true"><div class="obj"><div class="pockets-mini"><i></i><i class="n"></i><i></i><i></i><i></i><i></i></div></div><span class="lbl"><span class="zh">卡冊</span><span class="en">Binder</span></span></div>
+      <div class="back"><h2><span class="zh">卡冊</span><span class="en">Binder</span></h2><p><span class="zh">小卡和周邊以照片為主。已有、等貨中、想要、可交換；數量 − n ＋；拖曳排順序。搜尋一下就知道「我有沒有」。</span><span class="en">Photo-first cards and goods. Owned, on the way, wanted or for trade; − n + quantity; drag to reorder. Search answers "do I have it?"</span></p></div>
+      <button class="flip" aria-pressed="false"><span class="zh">翻到卡背：卡冊</span><span class="en">Flip: Binder</span></button>
+    </article>
+
+    <article class="pocket feat">
+      <div class="front" aria-hidden="true"><div class="obj"><div class="mini"></div></div><span class="lbl"><span class="zh">拍小卡</span><span class="en">Scan a card</span></span></div>
+      <div class="back"><h2><span class="zh">拍小卡</span><span class="en">Scan a card</span></h2><p><span class="zh">拍下實體小卡，自動裁切，再換卡套、貼貼紙、加雷射膜。開箱一次匯入多張。</span><span class="en">Photograph a real card and it crops itself. Pick a sleeve, add stickers and a holo film. After an unboxing, import many at once.</span></p></div>
+      <button class="flip" aria-pressed="false"><span class="zh">翻到卡背：拍小卡</span><span class="en">Flip: Scan a card</span></button>
+    </article>
+
+    <article class="pocket feat">
+      <div class="front" aria-hidden="true"><div class="obj"><div class="stub"><div class="main"><span class="k">抽選 · LOTTERY</span><b><span class="zh">台北場截止</span><span class="en">Taipei entry</span></b>12/18 23:59</div><div class="tear"><b>D-3</b></div></div></div><span class="lbl"><span class="zh">行事曆</span><span class="en">Calendar</span></span></div>
+      <div class="back"><h2><span class="zh">行事曆</span><span class="en">Calendar</span></h2><p><span class="zh">所有本命的抽選、當落、匯款與演唱會排在同一張時間表，一週前、一天前提醒；抽選和匯款截止前 3 小時再提醒一次。</span><span class="en">Lotteries, results, payments and concerts for every bias on one timeline. Reminders a week and a day before, plus 3 hours before lottery and payment deadlines.</span></p></div>
+      <button class="flip" aria-pressed="false"><span class="zh">翻到卡背：行事曆</span><span class="en">Flip: Calendar</span></button>
+    </article>
+
+    <article class="pocket feat">
+      <div class="front" aria-hidden="true"><div class="obj"><div class="receipt"><div><span>ALBUM</span><span>1,200</span></div><div><span>FC</span><span>900</span></div><div><span>GOODS</span><span>650</span></div><div class="t"><span>TOTAL</span><span>2,750</span></div></div></div><span class="lbl"><span class="zh">應援記帳</span><span class="en">Spending</span></span></div>
+      <div class="back"><h2><span class="zh">應援記帳</span><span class="en">Fan spending</span></h2><p><span class="zh">依本命和類別記帳，會費自動循環，還有推し貯金存錢罐。</span><span class="en">Spending by bias and category, recurring fanclub fees, and a savings jar for the next concert.</span></p></div>
+      <button class="flip" aria-pressed="false"><span class="zh">翻到卡背：應援記帳</span><span class="en">Flip: Fan spending</span></button>
+    </article>
+
+    <article class="pocket feat">
+      <div class="front" aria-hidden="true"><div class="obj"><div class="flyer"><div class="band"></div><div class="row"><span class="st">出</span><span class="cs"><i></i><i></i><i></i><i></i></span></div><div class="row"><span class="st w">徵</span><span class="cs"><i></i><i></i><i></i></span></div></div></div><span class="lbl"><span class="zh">換卡圖</span><span class="en">Trade flyer</span></span></div>
+      <div class="back"><h2><span class="zh">換卡圖</span><span class="en">Trade flyer</span></h2><p><span class="zh">一鍵做出「出／徵」換卡圖，或分享單張小卡，1080×1350 直接貼上社群。</span><span class="en">Turn your have and want lists into a trade flyer, or share one card, as a 1080×1350 image ready to post.</span></p></div>
+      <button class="flip" aria-pressed="false"><span class="zh">翻到卡背：換卡圖</span><span class="en">Flip: Trade flyer</span></button>
+    </article>
+
+    <article class="pocket feat">
+      <div class="front" aria-hidden="true"><div class="obj"><div class="widget"><small><span class="zh">推的天數</span><span class="en">days as a fan</span></small><b>1,024</b></div></div><span class="lbl"><span class="zh">小工具</span><span class="en">Widgets</span></span></div>
+      <div class="back"><h2><span class="zh">小工具</span><span class="en">Widgets</span></h2><p><span class="zh">主畫面和鎖定畫面：本命手幅與推的天數、下一張票的倒數、喜歡的小卡。</span><span class="en">Home and Lock Screen: your bias banner and days as a fan, a countdown to the next ticket, a favourite card.</span></p></div>
+      <button class="flip" aria-pressed="false"><span class="zh">翻到卡背：小工具</span><span class="en">Flip: Widgets</span></button>
+    </article>
+
+    <div class="pocket free">
+      <div class="slip"><h2><span class="zh">免費版</span><span class="en">Free version</span></h2><p><span class="zh">1 位本命 · 40 張小卡 · 20 件周邊。行事曆、記帳、iCloud 全部免費，永遠不會縮水。</span><span class="en">1 bias · 40 cards · 20 goods. Calendar, spending and iCloud are free, and that never shrinks.</span></p></div>
     </div>
+  </div>
+
+  <div class="sheet-foot">
+    <div class="pots" role="group" aria-label="推し色 / Bias colour">
+      <span class="zh">換推し色</span><span class="en">Bias colour</span>
+      <button class="pot" style="--c:#FF5C8A" data-c="#FF5C8A" aria-pressed="true" aria-label="Pink"></button>
+      <button class="pot" style="--c:#2EC4B6" data-c="#2EC4B6" aria-label="Mint"></button>
+      <button class="pot" style="--c:#FFB02E" data-c="#FFB02E" aria-label="Orange"></button>
+      <button class="pot" style="--c:#E5484D" data-c="#E5484D" aria-label="Red"></button>
+      <button class="pot" style="--c:#1C1A2E" data-c="#1C1A2E" aria-label="Black"></button>
+    </div>
+    <p class="hint"><span class="zh">點口袋翻到卡背，拖動小卡看雷射光</span><span class="en">Tap a pocket to flip it. Move the card to see the holo.</span></p>
   </div>
 </section>
 
-<section class="wrap rule feat" id="features">
-  <span class="kicker">Features · 功能</span>
-  <h2><span class="zh">像整理實體卡冊一樣</span><span class="en">Like sorting a real binder</span></h2>
-  <p class="lede"><span class="zh">每一樣東西都畫成它本來的樣子：手幅、票根、收據、卡套。</span><span class="en">Everything looks like the thing it is: a slogan banner, a ticket stub, a receipt, a toploader.</span></p>
-  <div class="grid">
-    <article class="tile">
-      <div class="obj"><div class="pockets" aria-hidden="true"><i></i><i class="n"></i><i></i><i></i><i></i><i></i></div></div>
-      <h3><span class="zh">卡冊</span><span class="en">Binder</span></h3>
-      <p><span class="zh">小卡和周邊以照片為主。已有、等貨中、想要、可交換；數量 − n ＋；拖曳排順序。搜尋一下就知道「我有沒有」。</span><span class="en">Photo-first cards and goods. Owned, on the way, wanted or for trade; − n + quantity; drag to reorder. Search answers "do I have it?"</span></p>
-    </article>
-    <article class="tile">
-      <div class="obj"><div class="mini" aria-hidden="true"><span class="sticker" style="right:-10px;top:8px">🎀</span><span class="sticker" style="left:-8px;bottom:6px">💜</span></div></div>
-      <h3><span class="zh">拍小卡</span><span class="en">Scan a card</span></h3>
-      <p><span class="zh">拍下實體小卡，自動裁切，再換卡套、貼貼紙、加雷射膜。開箱一次匯入多張。</span><span class="en">Photograph a real card and it crops itself. Pick a sleeve, add stickers and a holo film. After an unboxing, import many at once.</span></p>
-    </article>
-    <article class="tile">
-      <div class="obj"><div class="stub" aria-hidden="true"><div class="main"><span class="k">抽選 · LOTTERY</span><b><span class="zh">巡演 台北場 截止</span><span class="en">Tour, Taipei: entry closes</span></b>12/18 23:59</div><div class="tear"><b>D-3</b></div></div></div>
-      <h3><span class="zh">行事曆</span><span class="en">Calendar</span></h3>
-      <p><span class="zh">所有本命的抽選、當落、匯款與演唱會排在同一張時間表，一週前、一天前提醒；抽選和匯款截止前 3 小時再提醒一次。</span><span class="en">Lotteries, results, payments and concerts for every bias on one timeline. Reminders a week and a day before, plus 3 hours before lottery and payment deadlines.</span></p>
-    </article>
-    <article class="tile">
-      <div class="obj"><div class="receipt" aria-hidden="true"><div><span>ALBUM</span><span>1,200</span></div><div><span>FC</span><span>900</span></div><div><span>GOODS</span><span>650</span></div><div class="t"><span>TOTAL</span><span>2,750</span></div></div></div>
-      <h3><span class="zh">應援記帳</span><span class="en">Fan spending</span></h3>
-      <p><span class="zh">依本命和類別記帳，會費自動循環，還有推し貯金存錢罐。</span><span class="en">Spending by bias and category, recurring fanclub fees, and a savings jar for the next concert.</span></p>
-    </article>
-    <article class="tile">
-      <div class="obj"><div class="flyer" aria-hidden="true"><div class="band"></div><div class="row"><span class="st">出</span><span class="cs"><i></i><i></i><i></i><i></i></span></div><div class="row"><span class="st w">徵</span><span class="cs"><i></i><i></i><i></i></span></div></div></div>
-      <h3><span class="zh">換卡圖</span><span class="en">Trade flyer</span></h3>
-      <p><span class="zh">一鍵做出「出／徵」換卡圖，或分享單張小卡，1080×1350 直接貼上社群。</span><span class="en">Turn your have and want lists into a trade flyer, or share one card, as a 1080×1350 image ready to post.</span></p>
-    </article>
-    <article class="tile">
-      <div class="obj"><div class="widget" aria-hidden="true"><small><span class="zh">推的天數</span><span class="en">days as a fan</span></small><b>1,024</b></div></div>
-      <h3><span class="zh">小工具</span><span class="en">Widgets</span></h3>
-      <p><span class="zh">主畫面和鎖定畫面：本命手幅與推的天數、下一張票的倒數、喜歡的小卡。</span><span class="en">Home and Lock Screen: your bias banner and days as a fan, a countdown to the next ticket, a favourite card.</span></p>
-    </article>
+<section class="sheet next" id="pricing" aria-labelledby="price-h">
+  <h2 class="insert" id="price-h"><span class="zh">免費開始，買斷就好</span><span class="en">Free to start. Buy once.</span></h2>
+  <div class="plans">
+    <div class="plan best"><div class="main"><h3><span class="zh">買斷</span><span class="en">Lifetime</span></h3><p><span class="zh">付一次，完整版永久是你的</span><span class="en">Pay once, keep the full version</span></p></div><div class="price"><b>$49</b><small>USD</small></div></div>
+    <div class="plan"><div class="main"><h3><span class="zh">月費</span><span class="en">Monthly</span></h3><p><span class="zh">完整版，隨時可取消</span><span class="en">The full version, cancel any time</span></p></div><div class="price"><b>$3.99</b><small><span class="zh">每月</span><span class="en">a month</span></small></div></div>
   </div>
-</section>
+  <p class="note"><span class="zh"><b>免費版永遠不會縮水：</b>1 位本命、40 張已有或可交換的小卡（想要的小卡不限）、20 件周邊。行事曆、提醒、記帳、存錢、iCloud、匯出與匯入全部免費。價格以 App Store 顯示的當地價格為準。</span><span class="en"><b>The free version will never be cut back:</b> 1 bias, 40 owned or for-trade cards (wishlist cards are unlimited), 20 goods. Calendar, reminders, spending, savings, iCloud, export and import are all free. The App Store shows the price in your currency.</span></p>
 
-<section class="wrap rule split" id="pricing">
-  <div>
-    <span class="kicker">Privacy · 隱私</span>
-    <h2><span class="zh">你的收藏只屬於你</span><span class="en">Your collection is yours</span></h2>
-    <ul class="promise">
-      <li><span class="ic" aria-hidden="true">📱</span><div><h3><span class="zh">存在手機和你的 iCloud</span><span class="en">On your phone and your iCloud</span></h3><p><span class="zh">推冊沒有伺服器。同步走你自己的 iCloud，開發者也看不到。</span><span class="en">推冊 has no servers. Sync goes through your own iCloud, which the developer can't read.</span></p></div></li>
-      <li><span class="ic" aria-hidden="true">🚫</span><div><h3><span class="zh">無廣告、無追蹤</span><span class="en">No ads, no tracking</span></h3><p><span class="zh">沒有廣告、沒有分析工具、沒有第三方 SDK。</span><span class="en">No ads, no analytics, no third-party SDKs.</span></p></div></li>
-      <li><span class="ic" aria-hidden="true">💾</span><div><h3><span class="zh">隨時匯出</span><span class="en">Export any time</span></h3><p><span class="zh">一個備份檔就包含所有本命、小卡照片、行程和花費。</span><span class="en">One backup file holds every bias, card photo, date and expense.</span></p></div></li>
-    </ul>
-  </div>
-  <div>
-    <span class="kicker">Pricing · 價格</span>
-    <h2><span class="zh">免費開始，買斷就好</span><span class="en">Free to start. Buy once.</span></h2>
-    <div class="plans">
-      <div class="plan best"><div class="main"><span class="flag"><span class="zh">最划算</span><span class="en">Best value</span></span><h3><span class="zh">買斷</span><span class="en">Lifetime</span></h3><p><span class="zh">付一次，完整版永久是你的</span><span class="en">Pay once, keep the full version</span></p></div><div class="price"><b>$49</b><small>USD</small></div></div>
-      <div class="plan"><div class="main"><h3><span class="zh">月費</span><span class="en">Monthly</span></h3><p><span class="zh">完整版，隨時可取消</span><span class="en">The full version, cancel any time</span></p></div><div class="price"><b>$3.99</b><small><span class="zh">每月</span><span class="en">a month</span></small></div></div>
-    </div>
-    <p class="free-note"><span class="zh"><b>免費版永遠不會縮水：</b>1 位本命、40 張已有或可交換的小卡（想要的小卡不限）、20 件周邊。行事曆、提醒、記帳、存錢、iCloud、匯出與匯入全部免費。價格以 App Store 顯示的當地價格為準。</span><span class="en"><b>The free version will never be cut back:</b> 1 bias, 40 owned or for-trade cards (wishlist cards are unlimited), 20 goods. Calendar, reminders, spending, savings, iCloud, export and import are all free. The App Store shows the price in your currency.</span></p>
-  </div>
-</section>
-
-<section class="wrap rule end">
-  <h2><span class="zh">下一張小卡，放進推冊。</span><span class="en">Your next card goes in the binder.</span></h2>
-  <a class="btn" href="#" data-appstore>Download on the App Store</a>
+  <h2 class="insert" id="privacy"><span class="zh">你的收藏只屬於你</span><span class="en">Your collection is yours</span></h2>
+  <ul class="promise">
+    <li><h3><span class="zh">存在手機和你的 iCloud</span><span class="en">On your phone and your iCloud</span></h3><p><span class="zh">推冊沒有伺服器。同步走你自己的 iCloud，開發者也看不到。</span><span class="en">推冊 has no servers. Sync goes through your own iCloud, which the developer can't read.</span></p></li>
+    <li><h3><span class="zh">無廣告、無追蹤</span><span class="en">No ads, no tracking</span></h3><p><span class="zh">沒有廣告、沒有分析工具、沒有第三方 SDK。</span><span class="en">No ads, no analytics, no third-party SDKs.</span></p></li>
+    <li><h3><span class="zh">隨時匯出</span><span class="en">Export any time</span></h3><p><span class="zh">一個備份檔就包含所有本命、小卡照片、行程和花費。</span><span class="en">One backup file holds every bias, card photo, date and expense.</span></p></li>
+  </ul>
 </section>
 </main>
 
@@ -145,12 +136,15 @@
 
 <script>
 (function(){
-  const banner=document.getElementById('banner'),root=document.documentElement,tl=document.getElementById('tl');
+  const root=document.documentElement,tl=document.getElementById('tl');
   // text on the bias colour: ink on light colours, paper on dark ones (the app's Color.on(hex))
   const on=h=>{const n=parseInt(h.slice(1),16),l=(.299*(n>>16)+.587*(n>>8&255)+.114*(n&255))/255;return l>.6?'#1C1A2E':'#FFF7EC'};
   document.querySelectorAll('.pot').forEach(p=>p.addEventListener('click',()=>{
     root.style.setProperty('--oshi',p.dataset.c);root.style.setProperty('--on-oshi',on(p.dataset.c));
     document.querySelectorAll('.pot').forEach(x=>x.setAttribute('aria-pressed',x===p));
+  }));
+  document.querySelectorAll('.feat .flip').forEach(b=>b.addEventListener('click',()=>{
+    const on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);b.parentElement.classList.toggle('flipped',on);
   }));
   if(matchMedia('(prefers-reduced-motion: reduce)').matches)return; // static card, no tilt
   const move=e=>{const r=tl.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;

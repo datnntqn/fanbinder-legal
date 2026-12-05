@@ -1,0 +1,539 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-05T10:49:00+00:00",
+  "title": "Design System: 推冊 (Fanbinder) website",
+  "extensions": {
+    "colorMeta": {
+      "cover-violet": {
+        "role": "primary",
+        "displayName": "Cover Violet",
+        "canonical": "#6B5CFF",
+        "tonalRamp": [
+          "#14103C",
+          "#1B136C",
+          "#1D0FAE",
+          "#1700FF",
+          "#5A4BF1",
+          "#968DEC",
+          "#C7C3EF",
+          "#EDECF8"
+        ]
+      },
+      "cover-violet-night": {
+        "role": "primary",
+        "displayName": "Cover Violet Night",
+        "canonical": "#231E52",
+        "tonalRamp": [
+          "#1E1C31",
+          "#2F2B54",
+          "#403983",
+          "#5044BB",
+          "#7F78C5",
+          "#ABA7D3",
+          "#D0CEE3",
+          "#F0F0F5"
+        ]
+      },
+      "oshi-pink": {
+        "role": "primary",
+        "displayName": "推し色 Pink (default bias)",
+        "canonical": "#FF5C8A",
+        "tonalRamp": [
+          "#3C101D",
+          "#6C132C",
+          "#AE0F3C",
+          "#FF0048",
+          "#F14B7A",
+          "#EC8DA8",
+          "#EFC3CF",
+          "#F8ECF0"
+        ]
+      },
+      "oshi-mint": {
+        "role": "primary",
+        "displayName": "推し色 Mint",
+        "canonical": "#2EC4B6",
+        "tonalRamp": [
+          "#183431",
+          "#245B56",
+          "#2D9086",
+          "#30CFC0",
+          "#6BD2C8",
+          "#9FDAD4",
+          "#CBE7E4",
+          "#EFF6F5"
+        ]
+      },
+      "oshi-orange": {
+        "role": "primary",
+        "displayName": "推し色 Orange",
+        "canonical": "#FFB02E",
+        "tonalRamp": [
+          "#3C2C10",
+          "#6C4B13",
+          "#AE720F",
+          "#FF9F00",
+          "#F1B24B",
+          "#ECC88D",
+          "#EFDEC3",
+          "#F8F4EC"
+        ]
+      },
+      "oshi-red": {
+        "role": "primary",
+        "displayName": "推し色 Red",
+        "canonical": "#E5484D",
+        "tonalRamp": [
+          "#371617",
+          "#611E20",
+          "#9A2326",
+          "#DF2026",
+          "#DC6064",
+          "#E0999B",
+          "#E9C8C9",
+          "#F7EEEE"
+        ]
+      },
+      "ticket-yellow": {
+        "role": "secondary",
+        "displayName": "Ticket Yellow",
+        "canonical": "#FFD23F",
+        "tonalRamp": [
+          "#3C3210",
+          "#6C5713",
+          "#AE890F",
+          "#FFC300",
+          "#F1CA4B",
+          "#ECD68D",
+          "#EFE5C3",
+          "#F8F5EC"
+        ]
+      },
+      "stamp-red": {
+        "role": "tertiary",
+        "displayName": "Stamp Red",
+        "canonical": "#C62828",
+        "tonalRamp": [
+          "#351818",
+          "#5D2222",
+          "#932929",
+          "#D42B2B",
+          "#D56767",
+          "#DC9D9D",
+          "#E7CACA",
+          "#F6EEEE"
+        ]
+      },
+      "tab-pink": {
+        "role": "tertiary",
+        "displayName": "Index Tab Pink",
+        "canonical": "#FF8FB0",
+        "tonalRamp": [
+          "#3C101D",
+          "#6C132D",
+          "#AE0F3E",
+          "#FF004B",
+          "#F14B7C",
+          "#EC8DA9",
+          "#EFC3D0",
+          "#F8ECF0"
+        ]
+      },
+      "tab-mint": {
+        "role": "tertiary",
+        "displayName": "Index Tab Mint",
+        "canonical": "#8FE3D8",
+        "tonalRamp": [
+          "#193430",
+          "#255B54",
+          "#2F8E82",
+          "#33CCB8",
+          "#6CD0C3",
+          "#A0D9D2",
+          "#CBE6E3",
+          "#EFF6F5"
+        ]
+      },
+      "tab-apricot": {
+        "role": "tertiary",
+        "displayName": "Index Tab Apricot",
+        "canonical": "#FFC46B",
+        "tonalRamp": [
+          "#3C2B10",
+          "#6C4913",
+          "#AE6E0F",
+          "#FF9900",
+          "#F1AF4B",
+          "#ECC68D",
+          "#EFDDC3",
+          "#F8F3EC"
+        ]
+      },
+      "tab-lilac": {
+        "role": "tertiary",
+        "displayName": "Index Tab Lilac",
+        "canonical": "#C9C1FF",
+        "tonalRamp": [
+          "#16103C",
+          "#1F136C",
+          "#230FAE",
+          "#2100FF",
+          "#614BF1",
+          "#9A8DEC",
+          "#C8C3EF",
+          "#EEECF8"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#FFFFFF",
+        "tonalRamp": [
+          "#262626",
+          "#404040",
+          "#5E5E5E",
+          "#808080",
+          "#9E9E9E",
+          "#BDBDBD",
+          "#D9D9D9",
+          "#F2F2F2"
+        ],
+        "dark": "#2A2740"
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#1C1A2E",
+        "tonalRamp": [
+          "#21202C",
+          "#36334C",
+          "#4D4874",
+          "#635CA3",
+          "#8C87B5",
+          "#B2B0CA",
+          "#D4D3DF",
+          "#F1F1F4"
+        ],
+        "dark": "#FFF7EC"
+      },
+      "text2": {
+        "role": "neutral",
+        "displayName": "Text 2",
+        "canonical": "#4A4760",
+        "tonalRamp": [
+          "#24232A",
+          "#3B3946",
+          "#55526A",
+          "#716C93",
+          "#9592AB",
+          "#B7B6C4",
+          "#D6D5DC",
+          "#F2F1F3"
+        ],
+        "dark": "#D4D0E2"
+      },
+      "text3": {
+        "role": "neutral",
+        "displayName": "Text 3",
+        "canonical": "#6B6880",
+        "tonalRamp": [
+          "#252429",
+          "#3C3B44",
+          "#585667",
+          "#76728D",
+          "#9896A7",
+          "#B9B8C2",
+          "#D7D6DB",
+          "#F2F2F3"
+        ],
+        "dark": "#A9A5BD"
+      },
+      "stock": {
+        "role": "neutral",
+        "displayName": "Stock",
+        "canonical": "#ECE8F7",
+        "tonalRamp": [
+          "#211C31",
+          "#362A55",
+          "#4C3885",
+          "#6342BD",
+          "#8B76C6",
+          "#B2A6D4",
+          "#D4CEE3",
+          "#F1EFF5"
+        ],
+        "dark": "#3A3655"
+      },
+      "sticky-note": {
+        "role": "neutral",
+        "displayName": "Sticky Note",
+        "canonical": "#FFF3B8",
+        "tonalRamp": [
+          "#3C3510",
+          "#6C5D13",
+          "#AE930F",
+          "#FFD400",
+          "#F1D54B",
+          "#ECDC8D",
+          "#EFE7C3",
+          "#F8F6EC"
+        ]
+      },
+      "link-violet": {
+        "role": "neutral",
+        "displayName": "Link Violet",
+        "canonical": "#4F3FD9",
+        "tonalRamp": [
+          "#1A1735",
+          "#28225E",
+          "#342994",
+          "#3C2AD5",
+          "#7267D6",
+          "#A49DDC",
+          "#CDCAE8",
+          "#EFEEF6"
+        ],
+        "dark": "#B4ABFF"
+      },
+      "pvc-sheet": {
+        "role": "neutral",
+        "displayName": "PVC Sheet",
+        "canonical": "rgba(255,255,255,.18)",
+        "dark": "rgba(255,255,255,.07)"
+      },
+      "pvc-rim": {
+        "role": "neutral",
+        "displayName": "PVC Rim",
+        "canonical": "rgba(255,255,255,.6)",
+        "dark": "rgba(255,255,255,.24)"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Slogan banner and document titles; English, uppercase."
+      },
+      "display-zh": {
+        "displayName": "Display (Chinese)",
+        "purpose": "The same display lines in Huninn, never uppercased."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Document section heads."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Plan names, promise items."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "All running text."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Paper labels, flags, hints."
+      },
+      "print-line": {
+        "displayName": "Print line",
+        "purpose": "Ticket and era lines printed on objects."
+      },
+      "price": {
+        "displayName": "Price",
+        "purpose": "Numbers on ticket stubs."
+      }
+    },
+    "shadows": [
+      {
+        "name": "sheet-drop",
+        "value": "inset 0 0 0 1.5px var(--rim), 0 22px 40px -26px rgba(20,8,90,.6)",
+        "purpose": "PVC sheets and document pages."
+      },
+      {
+        "name": "pocket-rim",
+        "value": "inset 0 0 0 1.5px var(--rim)",
+        "purpose": "Pockets and banner."
+      },
+      {
+        "name": "paper-lift",
+        "value": "0 8px 16px -10px rgba(0,0,0,.35)",
+        "purpose": "Inserts, notes, promise list."
+      },
+      {
+        "name": "label-stick",
+        "value": "0 2px 4px rgba(0,0,0,.18)",
+        "purpose": "Paper labels."
+      },
+      {
+        "name": "ticket-drop",
+        "value": "drop-shadow(0 8px 14px rgba(28,26,46,.18))",
+        "purpose": "Plan tickets (filter)."
+      },
+      {
+        "name": "bias-glow",
+        "value": "0 20px 30px -16px color-mix(in srgb, var(--oshi) 70%, #000)",
+        "purpose": "Sample card only."
+      },
+      {
+        "name": "key-edge",
+        "value": "0 6px 12px -6px rgba(0,0,0,.55)",
+        "purpose": "Ink key bottom edge from the app Keypad; collapses on press."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(.16,1,.3,1)",
+        "purpose": "Pocket flip (.55s), toploader settle (.4s), bias recolour (.5s)."
+      },
+      {
+        "name": "key-press",
+        "value": ".12s",
+        "purpose": "Key press transform and edge."
+      },
+      {
+        "name": "reduced-motion",
+        "value": "opacity .2s",
+        "purpose": "Flip becomes a cross-fade; no holo tilt; no smooth scroll."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tablet",
+        "value": "720px"
+      },
+      {
+        "name": "header",
+        "value": "860px"
+      },
+      {
+        "name": "desktop",
+        "value": "1000px"
+      },
+      {
+        "name": "tabs-rail",
+        "value": "1220px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Ink Key",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary action key with the app Keypad bottom edge; presses down.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Download on the App Store</a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 18px;border-radius:12px;background:#1C1A2E;color:#fff;font-family:-apple-system,BlinkMacSystemFont,'PingFang TC',system-ui,sans-serif;font-weight:800;font-size:16px;text-decoration:none;box-shadow:0 6px 12px -6px rgba(0,0,0,.55);transition:transform .12s,box-shadow .12s}.ds-btn:active{transform:translateY(3px);box-shadow:0 0 0 #000}.ds-btn:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}"
+    },
+    {
+      "name": "Get Key",
+      "kind": "button",
+      "refersTo": "button-get",
+      "description": "Header download key in ticket yellow.",
+      "html": "<div class=\"ds-cover\"><a class=\"ds-get\" href=\"#\">Get</a></div>",
+      "css": ".ds-cover{background:#6B5CFF;padding:16px}.ds-get{display:inline-flex;align-items:center;min-height:44px;padding:8px 15px;border-radius:12px;background:#FFD23F;color:#1C1A2E;font-family:-apple-system,BlinkMacSystemFont,'PingFang TC',system-ui,sans-serif;font-weight:800;font-size:15px;text-decoration:none;box-shadow:0 6px 12px -6px rgba(0,0,0,.5);transition:transform .12s,box-shadow .12s}.ds-get:active{transform:translateY(3px);box-shadow:none}.ds-get:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}"
+    },
+    {
+      "name": "Header on the Cover",
+      "kind": "nav",
+      "refersTo": "button-lang",
+      "description": "Logo, links, language pill and Get key on the violet cover.",
+      "html": "<header class=\"ds-top\"><span class=\"ds-logo\">推冊</span><nav><a href=\"#\">Features</a><a href=\"#\" aria-current=\"page\">Privacy</a></nav><button class=\"ds-lang\">中文</button></header>",
+      "css": ".ds-top{display:flex;align-items:center;gap:18px;padding:8px 14px;background:#6B5CFF;border-bottom:1px solid rgba(255,255,255,.28);font-family:-apple-system,BlinkMacSystemFont,'PingFang TC',system-ui,sans-serif;}.ds-logo{font:400 24px/1 'Huninn','PingFang TC',sans-serif;color:#fff}.ds-top nav{display:flex;gap:20px;font-weight:700;font-size:15px}.ds-top nav a{color:#fff;text-decoration:none}.ds-top nav a[aria-current]{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}.ds-lang{margin-left:auto;min-height:44px;padding:0 13px;border:1.5px solid #fff;border-radius:22px;background:none;color:#fff;font-weight:800;font-size:14px}.ds-lang:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}"
+    },
+    {
+      "name": "Slogan Banner in Sheet",
+      "kind": "custom",
+      "refersTo": "banner",
+      "description": "PVC sheet with the bias-colour slogan banner in its long pocket.",
+      "html": "<div class=\"ds-cover\"><div class=\"ds-sheet\"><div class=\"ds-banner\"><h1>A binder for your bias</h1></div></div></div>",
+      "css": ".ds-cover{background:#6B5CFF;padding:16px}.ds-sheet{background:rgba(255,255,255,.18);border-radius:18px;padding:10px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6),0 22px 40px -26px rgba(20,8,90,.6)}.ds-banner{position:relative;background:var(--oshi,#FF5C8A);color:#1C1A2E;border-radius:8px;padding:22px 18px 34px;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}.ds-banner::after{content:\"\";position:absolute;left:10px;right:10px;bottom:12px;border-top:2px dashed currentColor;opacity:.55}.ds-banner h1{margin:0;font-family:'Archivo','Huninn','PingFang TC',system-ui,sans-serif;font-weight:900;font-stretch:66%;font-size:56px;line-height:.92;text-transform:uppercase}"
+    },
+    {
+      "name": "Feature Pocket",
+      "kind": "card",
+      "refersTo": "pocket",
+      "description": "55:85 pocket with object front and paper label; flips to the card back.",
+      "html": "<div class=\"ds-cover\"><button class=\"ds-pocket\" aria-pressed=\"false\"><span class=\"ds-front\"><span class=\"ds-lbl\">Binder</span></span></button></div>",
+      "css": ".ds-cover{background:#6B5CFF;padding:16px}.ds-pocket{position:relative;display:block;width:150px;aspect-ratio:55/85;border:0;border-radius:8px;padding:7px;background:rgba(255,255,255,.3);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.6);cursor:pointer}.ds-front{position:absolute;inset:7px;border-radius:6px;background:color-mix(in srgb,var(--oshi,#FF5C8A) 16%,#fff);transition:transform .55s cubic-bezier(.16,1,.3,1)}.ds-pocket:hover .ds-front{transform:rotateY(-12deg)}.ds-pocket:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}.ds-lbl{position:absolute;left:8px;bottom:10px;background:#fff;color:#1C1A2E;font-family:-apple-system,BlinkMacSystemFont,'PingFang TC',system-ui,sans-serif;font:800 13px/1 sans-serif;padding:6px 8px;border-radius:3px;transform:rotate(-3deg);box-shadow:0 2px 4px rgba(0,0,0,.18)}"
+    },
+    {
+      "name": "Download Ticket",
+      "kind": "custom",
+      "refersTo": "download-ticket",
+      "description": "Yellow ticket with print line, title, barcode and perforated key.",
+      "html": "<div class=\"ds-ticket\"><span class=\"ds-k\">ADMIT ONE · 推冊</span><b>Get<br>推冊</b><span class=\"ds-bar\"></span></div>",
+      "css": ".ds-ticket{width:170px;border-radius:6px;background:#FFD23F;color:#1C1A2E;padding:12px 11px 11px;display:flex;flex-direction:column;gap:6px;box-shadow:0 10px 18px -12px rgba(0,0,0,.5)}.ds-k{font-family:'Archivo','Huninn','PingFang TC',system-ui,sans-serif;font-weight:900;font-size:11px;letter-spacing:.1em}.ds-ticket b{font-family:'Archivo','Huninn','PingFang TC',system-ui,sans-serif;font-weight:900;font-stretch:66%;font-size:42px;line-height:.9;text-transform:uppercase}.ds-bar{height:44px;background:repeating-linear-gradient(90deg,#1C1A2E 0 2px,transparent 2px 4px,#1C1A2E 4px 5px,transparent 5px 8px)}"
+    },
+    {
+      "name": "Plan Ticket",
+      "kind": "card",
+      "refersTo": "plan-ticket",
+      "description": "Paper ticket with perforated price stub; best plan gets yellow stub and red flag.",
+      "html": "<div class=\"ds-plan\"><div class=\"ds-main\"><h3>Lifetime</h3><p>Pay once, keep the full version</p></div><div class=\"ds-price\"><b>$49</b><small>USD</small></div></div>",
+      "css": ".ds-plan{display:flex;max-width:380px;filter:drop-shadow(0 8px 14px rgba(28,26,46,.18));font-family:-apple-system,BlinkMacSystemFont,'PingFang TC',system-ui,sans-serif;}.ds-main{flex:1;position:relative;background:#fff;color:#1C1A2E;border-radius:14px 0 0 14px;padding:16px 18px}.ds-main h3{margin:0;font-size:17px}.ds-main p{margin:4px 0 0;color:#4A4760;font-size:15px}.ds-flag{position:absolute;right:12px;top:-11px;background:#C62828;color:#fff;font-weight:800;font-size:13px;padding:3px 8px;border-radius:6px}.ds-price{width:112px;border-radius:0 14px 14px 0;border-left:2px dashed rgba(28,26,46,.5);background:#FFD23F;color:#1C1A2E;display:flex;flex-direction:column;align-items:center;justify-content:center}.ds-price b{font-family:'Archivo','Huninn','PingFang TC',system-ui,sans-serif;font-weight:900;font-stretch:70%;font-size:32px}"
+    },
+    {
+      "name": "Ink Pots",
+      "kind": "chip",
+      "refersTo": "ink-pot",
+      "description": "Bias colour picker; the pressed pot lifts inside a white and ink ring.",
+      "html": "<div class=\"ds-pots\"><button class=\"ds-pot\" style=\"--c:#FF5C8A\" aria-pressed=\"true\" aria-label=\"Pink\"></button><button class=\"ds-pot\" style=\"--c:#2EC4B6\" aria-pressed=\"false\" aria-label=\"Mint\"></button><button class=\"ds-pot\" style=\"--c:#FFB02E\" aria-pressed=\"false\" aria-label=\"Orange\"></button></div>",
+      "css": ".ds-pots{display:flex;gap:10px;background:#6B5CFF;padding:16px}.ds-pot{width:44px;height:44px;border:0;border-radius:50%;background:var(--c);box-shadow:inset 0 -6px 0 rgba(0,0,0,.18),0 0 0 1.5px rgba(28,26,46,.3);transition:transform .2s,box-shadow .2s;cursor:pointer}.ds-pot[aria-pressed=true],.ds-pot:hover{box-shadow:inset 0 -6px 0 rgba(0,0,0,.18),0 0 0 3px #fff,0 0 0 5px #1C1A2E;transform:translateY(-3px)}.ds-pot:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}"
+    },
+    {
+      "name": "Loose-leaf Document with Index Tabs",
+      "kind": "custom",
+      "refersTo": "doc-page",
+      "description": "Punched white page with coloured section tabs and a sticky-note summary.",
+      "html": "<div class=\"ds-cover\"><div class=\"ds-doc\"><nav class=\"ds-toc\"><a href=\"#\">Data</a><a href=\"#\">iCloud</a><a href=\"#\">Camera</a></nav><div class=\"ds-note\">推冊 collects no data about you.</div></div></div>",
+      "css": ".ds-cover{background:#6B5CFF;padding:16px}.ds-doc{position:relative;background:#fff;color:#1C1A2E;border-radius:10px;padding:26px 18px 30px 44px;box-shadow:0 22px 40px -26px rgba(20,8,90,.6);font-family:-apple-system,BlinkMacSystemFont,'PingFang TC',system-ui,sans-serif;}.ds-doc::before{content:\"\";position:absolute;left:12px;top:26px;bottom:26px;width:16px;background:radial-gradient(circle,#6B5CFF 0 6.5px,transparent 7px) center/16px 110px repeat-y}.ds-toc{display:flex;gap:6px}.ds-toc a{padding:9px 12px;border-radius:8px 8px 0 0;color:#1C1A2E;font-weight:700;font-size:14px;text-decoration:none;border-bottom:2px solid #1C1A2E;background:#FF8FB0}.ds-toc a:nth-child(2){background:#FFD23F}.ds-toc a:nth-child(3){background:#8FE3D8}.ds-toc a:focus-visible{outline:3px solid #FFD23F;outline-offset:3px}.ds-note{margin-top:20px;background:#FFF3B8;border-radius:4px;padding:16px 18px;transform:rotate(-.4deg);box-shadow:0 8px 16px -10px rgba(0,0,0,.35)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Fan's Binder",
+    "overview": "**Creative North Star: \"The Fan's Binder\"**\n\nThe website is the binder the fan already keeps. The page ground is its violet cover; content sits on clear PVC sheets punched along the left edge; the slogan banner fills the long top pocket and the app's features are objects filed in 55:85 card pockets. Documents (privacy, support, terms) are white loose-leaf pages punched for the same rings, with coloured index tabs. Everything a visitor touches is a thing a fan handles: a ticket, a paper label, a sticky note, an ink pot.\n\nThis is the web sibling of the app's system (`/Users/datnnt/App/fanbinder/DESIGN.md`, \"應援手幅 · Slogan & Ticket\"). It keeps the app's slogan banner, yellow ticket, ink pots, ink key with a bottom edge, and the Archivo + Huninn pairing. The one deliberate change is the ground: the app sits on cream paper, the site sits on the violet cover, because on the web the binder is seen closed-then-opened. Density is low and the voice is bilingual (zh-Hant first, English toggle), mobile first for iPhone readers arriving from social links.",
+    "keyCharacteristics": [
+      "Violet cover ground, translucent PVC sheets, white paper for anything that must be read at length.",
+      "推し色 is a live variable: the banner, sample card, card backs and pocket fronts all follow the chosen ink pot.",
+      "Objects instead of feature cards: binder grid, toploader, ticket stub, receipt, trade flyer, widget.",
+      "Paper labels and notes sit slightly off-angle; sheets and pockets sit square.",
+      "No cream ground, no emoji, no invented ratings."
+    ],
+    "rules": [
+      {
+        "name": "The One Bias Rule",
+        "body": "Only one 推し色 is live at a time and every bias-coloured surface reads the same variable. Never hard-code a second bias colour into a component.",
+        "section": "colors"
+      },
+      {
+        "name": "The Yellow Means Take Rule",
+        "body": "Ticket yellow marks the download, the recommended plan and focus. It is not a decorative accent.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Hands Rule",
+        "body": "Every display line exists twice: Archivo uppercase for English, Huninn upright for Chinese. Never uppercase or condense the Chinese.",
+        "section": "typography"
+      },
+      {
+        "name": "The Plastic Then Paper Rule",
+        "body": "Clear things get inset rims; paper gets a drop shadow. Never put a drop shadow on a sheet's rim or an inset rim on paper.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep the violet cover as the page ground and put long reading on white paper.",
+      "Do drive every bias-coloured surface from the single `--oshi` variable and pick text on it by luminance.",
+      "Do show a feature as the object it makes (a binder grid, a receipt, a ticket stub), filed in a 55:85 pocket.",
+      "Do set every display line in both Archivo (English, uppercase) and Huninn (Chinese).",
+      "Do give every flip, tilt and recolour a Reduce Motion fallback."
+    ],
+    "donts": [
+      "**Don't** use a cream or off-white page ground; that is the app's ground, not the site's.",
+      "**Don't** use emoji or invented ratings and testimonials.",
+      "**Don't** use ticket yellow as decoration; it marks the download, the recommended plan and focus.",
+      "**Don't** rotate sheets, pockets or keys; only stuck-on paper (labels, inserts, notes, stamps) sits off-angle.",
+      "**Don't** replace the pocket grid with equal feature cards or a split hero."
+    ]
+  }
+}
