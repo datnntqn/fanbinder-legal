@@ -25,7 +25,7 @@ Product truth lives in the app repo: `../fanbinder/PRODUCT.md` (capabilities, pr
 ## Positioning
 
 - Fully offline, no ads, no tracking, no account; data on the phone and the user's own iCloud.
-- Lifetime US$49 shown first, optional monthly US$3.99; the free tier never shrinks (1 bias, 40 owned/trade cards, wishlist unlimited, 20 goods).
+- Lifetime US$39.99 shown first, yearly US$19.99 and monthly US$3.99; the free tier never shrinks (1 bias, 40 owned/trade cards, wishlist unlimited, 20 goods).
 - Native Traditional Chinese with Taiwan fandom vocabulary.
 - Physical card → digital card capture with toploader decoration and holographic tilt.
 
