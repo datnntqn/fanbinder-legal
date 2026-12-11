@@ -1,5 +1,5 @@
 // The App Store link for every "Get" and "Download" button. Empty = buttons show "Coming soon".
-const APP_STORE_URL = '';
+const APP_STORE_URL = 'https://apps.apple.com/app/id6843595726';
 
 // Language: zh-Hant for Chinese browsers, English for everyone else, the reader's choice remembered.
 // Loaded in <head> so the page never flashes both languages.
